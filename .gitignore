@@ -4,3 +4,10 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+
+# Secrets et fichiers locaux (ajouté lors de l'audit sécurité)
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
